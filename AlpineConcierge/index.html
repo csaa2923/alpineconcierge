@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Alpine Concierge Tirol · 24/7 Concierge Service</title>
+  <meta name="description" content="Alpine Concierge Tirol – exklusiver Concierge-Service in Tirol. Persönlich, diskret und 24/7 per WhatsApp erreichbar." />
+  <meta name="theme-color" content="#101820" />
+
+  <meta property="og:title" content="Alpine Concierge Tirol" />
+  <meta property="og:description" content="Your Personal Concierge in Tirol – 24/7." />
+  <meta property="og:type" content="website" />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="floating-whatsapp" id="floatingWhatsapp" target="_blank">WhatsApp Concierge</a>
+
+  <header class="hero" id="home">
+    <nav class="navbar">
+      <a href="#home" class="brand">
+        <img src="images/logo.png" alt="Alpine Concierge Tirol Logo" />
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Menü öffnen">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#services" data-i18n="navServices"></a>
+        <a href="#regions" data-i18n="navRegions"></a>
+        <a href="#request" data-i18n="navRequest"></a>
+        <a href="#faq" data-i18n="navFaq"></a>
+        <a href="#legal" data-i18n="navLegal"></a>
+      </div>
+
+      <div class="language-switch">
+        <button data-lang="de">DE</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="it">IT</button>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="eyebrow" data-i18n="eyebrow"></div>
+      <h1 data-i18n="heroTitle"></h1>
+      <div class="gold-divider"></div>
+      <p data-i18n="heroText"></p>
+      <a class="primary-button" id="heroWhatsapp" target="_blank" data-i18n="heroButton"></a>
+      <div class="hero-note" data-i18n="heroNote"></div>
+    </div>
+
+    <div class="hero-cards">
+      <article>
+        <span>♛</span>
+        <strong data-i18n="card1Title"></strong>
+        <p data-i18n="card1Text"></p>
+      </article>
+      <article>
+        <span>◇</span>
+        <strong data-i18n="card2Title"></strong>
+        <p data-i18n="card2Text"></p>
+      </article>
+      <article>
+        <span>△</span>
+        <strong data-i18n="card3Title"></strong>
+        <p data-i18n="card3Text"></p>
+      </article>
+      <article>
+        <span>◷</span>
+        <strong data-i18n="card4Title"></strong>
+        <p data-i18n="card4Text"></p>
+      </article>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro-section">
+      <div class="section-label" data-i18n="introLabel"></div>
+      <h2 data-i18n="introTitle"></h2>
+      <p data-i18n="introText"></p>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-head">
+        <div class="section-label" data-i18n="servicesLabel"></div>
+        <h2 data-i18n="servicesTitle"></h2>
+      </div>
+
+      <div class="service-grid">
+        <button class="service-card" data-service="Restaurant / Gourmet">
+          <span>🍽</span><strong data-i18n="serviceRestaurant"></strong><p data-i18n="serviceRestaurantText"></p>
+        </button>
+        <button class="service-card" data-service="Experiences">
+          <span>🏔</span><strong data-i18n="serviceExperience"></strong><p data-i18n="serviceExperienceText"></p>
+        </button>
+        <button class="service-card" data-service="Transfer / Chauffeur">
+          <span>🚘</span><strong data-i18n="serviceTransfer"></strong><p data-i18n="serviceTransferText"></p>
+        </button>
+        <button class="service-card" data-service="Hotels / Chalets">
+          <span>🏨</span><strong data-i18n="serviceHotel"></strong><p data-i18n="serviceHotelText"></p>
+        </button>
+        <button class="service-card" data-service="Wellness / Spa">
+          <span>💆</span><strong data-i18n="serviceWellness"></strong><p data-i18n="serviceWellnessText"></p>
+        </button>
+        <button class="service-card" data-service="VIP Service">
+          <span>✦</span><strong data-i18n="serviceVip"></strong><p data-i18n="serviceVipText"></p>
+        </button>
+      </div>
+    </section>
+
+    <section id="regions" class="section regions">
+      <div class="section-head">
+        <div class="section-label" data-i18n="regionsLabel"></div>
+        <h2 data-i18n="regionsTitle"></h2>
+      </div>
+
+      <div class="region-grid">
+        <button data-region="Innsbruck">Innsbruck</button>
+        <button data-region="Kitzbühel">Kitzbühel</button>
+        <button data-region="Seefeld">Seefeld</button>
+        <button data-region="Ischgl">Ischgl</button>
+        <button data-region="St. Anton">St. Anton</button>
+        <button data-region="Sölden / Ötztal">Sölden / Ötztal</button>
+        <button data-region="Zillertal">Zillertal</button>
+        <button data-region="Achensee">Achensee</button>
+        <button data-region="Wilder Kaiser">Wilder Kaiser</button>
+        <button data-region="Osttirol">Osttirol</button>
+      </div>
+    </section>
+
+    <section class="section promise">
+      <div class="promise-card">
+        <div class="section-label" data-i18n="promiseLabel"></div>
+        <h2 data-i18n="promiseTitle"></h2>
+        <p data-i18n="promiseText"></p>
+      </div>
+    </section>
+
+    <section id="request" class="section request-section">
+      <div class="section-head">
+        <div class="section-label" data-i18n="requestLabel"></div>
+        <h2 data-i18n="requestTitle"></h2>
+      </div>
+
+      <div class="request-panel">
+        <div class="form-grid">
+          <label>
+            <span data-i18n="selectService"></span>
+            <select id="serviceSelect"></select>
+          </label>
+
+          <label>
+            <span data-i18n="selectRegion"></span>
+            <select id="regionSelect"></select>
+          </label>
+
+          <label>
+            <span data-i18n="selectTime"></span>
+            <select id="timeSelect"></select>
+          </label>
+
+          <label>
+            <span data-i18n="selectPeople"></span>
+            <select id="peopleSelect"></select>
+          </label>
+
+          <label class="full">
+            <span data-i18n="extraLabel"></span>
+            <textarea id="extraText"></textarea>
+          </label>
+        </div>
+
+        <a id="sendWhatsapp" class="whatsapp-submit" target="_blank" data-i18n="sendWhatsapp"></a>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="section-head">
+        <div class="section-label">FAQ</div>
+        <h2 data-i18n="faqTitle"></h2>
+      </div>
+
+      <details open>
+        <summary data-i18n="faq1Q"></summary>
+        <p data-i18n="faq1A"></p>
+      </details>
+      <details>
+        <summary data-i18n="faq2Q"></summary>
+        <p data-i18n="faq2A"></p>
+      </details>
+      <details>
+        <summary data-i18n="faq3Q"></summary>
+        <p data-i18n="faq3A"></p>
+      </details>
+    </section>
+
+    <section id="legal" class="section legal">
+      <div class="section-head">
+        <div class="section-label" data-i18n="legalLabel"></div>
+        <h2 data-i18n="legalTitle"></h2>
+      </div>
+
+      <div class="legal-card">
+        <strong>Alpine Concierge Tirol</strong><br />
+        Inhaberin: Nadja Holzer<br />
+        Michael-Gaismair-Straße 120<br />
+        6410 Telfs, Österreich<br /><br />
+        Telefon / WhatsApp: +43 677 61410679<br />
+        E-Mail: office@innsbruck-immobilie.at<br />
+        Keine UID vorhanden.<br /><br />
+        <span data-i18n="legalText"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Alpine Concierge Tirol · Your Personal Concierge in Tirol – 24/7
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
